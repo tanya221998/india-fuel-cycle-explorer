@@ -1,0 +1,27 @@
+{
+  "title": "India’s nuclear fuel cycle: reading the evidence",
+  "reviewed_on": "2026-12-02",
+  "coverage_note": "Curated source snapshot; not a live feed or exhaustive review. Electricity observations end in FY 2024–25.",
+  "generation": [
+    {"fy":"2020–21","million_kwh":43029,"source_id":"S1","locator":"Electricity Generation (Million Units), row 2020-2021"},
+    {"fy":"2021–22","million_kwh":47112,"source_id":"S1","locator":"Electricity Generation (Million Units), row 2021-2022"},
+    {"fy":"2022–23","million_kwh":45855,"source_id":"S1","locator":"Electricity Generation (Million Units), row 2022-2023"},
+    {"fy":"2023–24","million_kwh":47971,"source_id":"S1","locator":"Electricity Generation (Million Units), row 2023-2024"},
+    {"fy":"2024–25","million_kwh":56681,"source_id":"S1","locator":"Electricity Generation (Million Units), row 2024-2025"}
+  ],
+  "waste": [
+    {"class":"Low-level","annual_m3_approx":125000,"source_id":"S2","locator":"Paragraph beginning The volume of low and intermediate level wastes","period":"Approximate annual volumes reported over preceding ten years; exact fiscal-year endpoints not specified","scope":"Operating nuclear power stations; physical state not specified for these figures"},
+    {"class":"Intermediate-level","annual_m3_approx":130,"source_id":"S2","locator":"Same paragraph, respectively","period":"Approximate annual volumes reported over preceding ten years; exact fiscal-year endpoints not specified","scope":"Operating nuclear power stations; physical state not specified for these figures"}
+  ],
+  "paper_claims": [
+    {"id":"P1","metric":"Spent-fuel radioactivity present in high-level liquid waste","relation":">","value":98,"unit":"percent","source_id":"S3","locator":"Printed p. 24 (PDF p. 1), abstract and Management of High Level Liquid Waste","scope":"Waste stream described by the authors; not a measured present-day national share"}
+  ],
+  "sources": [
+    {"id":"S1","type":"Government data","title":"Production of Nuclear Energy","authors":"Department of Atomic Energy / Press Information Bureau","date":"2026-02-11","url":"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226342","used_for":"Five fiscal-year commercial electricity-generation observations. Million units interpreted as million kWh; divided by 1,000 for TWh.","access":"Full HTML table read","locator":"Table: Electricity Generation (Million Units)"},
+    {"id":"S2","type":"Government data","title":"Nuclear Waste Management System","authors":"Department of Atomic Energy / Press Information Bureau","date":"2025-07-23","url":"https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2147270","used_for":"Two approximate annual waste-volume figures. 1.25 lakh converted to 125,000. Not a year-by-year series or a reprocessing-only inventory.","access":"Full HTML statement read","locator":"Paragraph beginning The volume of low and intermediate level wastes"},
+    {"id":"S3","type":"Research article","title":"Indian Experience: Vitrification of High Level Liquid Waste","authors":"D. B. Mehta, Gattu Suneel, D. Anirudhha, Sangam Gupta and J. K. Gayen","date":"2022-01","url":"https://www.barc.gov.in/barc_nl/2022/2022010205.pdf","used_for":"Paper-derived >98% radioactivity lower bound and waste-management context. No digitized process curves or operational parameters.","access":"Public full-text technical article; not represented as a peer-reviewed journal paper","locator":"BARC Newsletter 380, printed pp. 24–27; lower bound p. 24 (PDF p. 1)"},
+    {"id":"S4","type":"Research article","title":"Closed Fuel Cycle: For Sustainable Growth of Nuclear Power Program in India","authors":"C. P. Kaushik and K. V. Ravi","date":"2022-01","url":"https://www.barc.gov.in/barc_nl/2022/2022010202.pdf","used_for":"Qualitative distinction between once-through and recycling pathways; not a quantitative forecast.","access":"Public full-text technical article; not represented as a peer-reviewed journal paper","locator":"BARC Newsletter 380, PDF p. 1, Fuel Cycle Options"},
+    {"id":"S5","type":"Government context","title":"Strategy for Nuclear Waste Management","authors":"Department of Atomic Energy / Press Information Bureau","date":"2026-01-29","url":"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220284","used_for":"Contemporary policy description: nearly closed cycle and vitrified high-level waste in interim storage. Future R&D ambitions are not treated as proven outcomes.","access":"Full HTML statement read","locator":"Paragraphs describing nearly closed cycle and interim storage"},
+    {"id":"S6","type":"Institutional report","title":"IGCAR Annual Report 2024","authors":"Indira Gandhi Centre for Atomic Research","date":"2024","url":"https://www.igcar.gov.in/publications/igc_annual_report_2024.pdf","used_for":"Background link to IGCAR’s published work. No claim that the author participated in report activities.","access":"Public report; relevant passages read","locator":"Section IV-26, Hot commissioning of DFRP"}
+  ]
+}
